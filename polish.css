@@ -29,6 +29,6 @@ a,button{-webkit-tap-highlight-color:transparent}
 @media (max-width:620px){.b45 button:last-child:nth-child(odd):not(:only-child){grid-column:1/-1;flex-direction:row;align-items:center;min-height:64px}.b45 button:last-child:nth-child(odd):not(:only-child) b{margin:0}}
 @media (prefers-reduced-motion:reduce){.b45 button,.q45 button,.n45 button,.n45 i,.lyt [role=tab]{transition:none}.b45 button:hover,.q45 button:hover,.b45 button:active,.q45 button:active{transform:none}}
 
-/* Planner (kreator.js): on the home page it takes turns with the goals, on Loyalty Booster it replaces the six problems */
-#problemy-h[data-kx=have] :is(.phg,.cpz),#ly-six[data-kx] .lyt{display:none!important}
+/* Planner (kreator.js): on the home page it takes turns with the goals, on Loyalty Booster it sits below the six problems, closed until used */
+#problemy-h[data-kx=have] :is(.phg,.cpz){display:none!important}
 #fm textarea{field-sizing:content;max-height:420px}
