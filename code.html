@@ -16,4 +16,4 @@ button{height:60px;border:0;border-radius:30px;background:#ff4b1f;color:#15171a;
 <script>(()=>{const $=i=>document.getElementById(i),h=location.hash;let bad='That code does not work. Check it and try again.';
 if(h==='#pl'||(h!=='#en'&&/^pl/i.test(navigator.language))){document.documentElement.lang='pl';$('h').textContent='Podaj kod dostępu';$('l').textContent='Kod dostępu';$('b').textContent='Otwórz';$('n').textContent='Nie masz kodu?';bad='Ten kod nie działa. Sprawdź go i spróbuj ponownie.'}
 document.querySelector('form').addEventListener('submit',e=>{e.preventDefault();if($('c').value.replace(/\s/g,'')!=='5566'){$('e').textContent=bad;$('c').select();return}
-try{localStorage.setItem('pp-open','1')}catch(_){}window.name='pp-open';location.replace((new URLSearchParams(location.search).get('to')==='marketing'?'./marketing/':'./')+h)})})()</script></body></html>
+try{localStorage.setItem('pp-open','1')}catch(_){}window.name='pp-open';location.replace(({marketing:'./marketing/',presentations:'./marketing/presentations/'}[new URLSearchParams(location.search).get('to')]||'./')+h)})})()</script></body></html>
