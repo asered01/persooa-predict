@@ -183,7 +183,7 @@ let W=null;
 function mount(section,ctx,full){
  const lang=document.documentElement.lang.startsWith('pl')?'pl':'en',t=T[lang],z=KEEP[ctx],ly=ctx=='ly';
  const G=[...t.G[ctx]],Q=[...F[ctx]],host=document.createElement('div'),top=section.querySelector('.top');
- host.id='kreator';host.className=full?'full':section.classList.contains('tint')?'on-tint':'';top.after(host);
+ host.id='kreator';host.className=full?'full':section.classList.contains('tint')?'on-tint':'';(!full&&!ly&&section.querySelector('.phg')||top).after(host);
  const root=host.attachShadow({mode:'open'}),$=i=>root.getElementById(i);
  const setOg=()=>{const o=z.og.trim();G[-1]=[o,o,...t.w.og]};Q[-1]=[0,0];setOg();
  const nb=s=>lang!='pl'?s.replace(/e-mail/g,'e\u2011mail'):s.replace(/e-mail/g,'e\u2011mail').replace(/(^|[\s(„>])([aiowzuAIOWZU]) /g,'$1$2\u00a0').replace(/(^|[\s(„>])([aiowzuAIOWZU]) /g,'$1$2\u00a0').replace(/(\d) (?=\d|tys|mln|miesi|minut|dni)/g,'$1\u00a0');
