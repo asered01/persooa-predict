@@ -64,7 +64,7 @@ h3,h4,p,ul,dl,dd{margin:0;padding:0}h3,h4{font-weight:500;letter-spacing:-.03em;
 :host(.on-tint){--a:#fff;--b:#eff2f4}
 .end .cap{margin:10px 0 0}.note{background:#2a2d32;border-radius:20px;padding:clamp(20px,2.4vw,32px);align-self:start}.note h4{font-size:22px;margin-bottom:12px}.ms{white-space:pre-line;font-size:17px;line-height:1.5;margin-bottom:14px;overflow-wrap:anywhere}.note .nav{padding-top:20px}.note .m{font-size:15px}
 
-.intro{display:flex;align-items:center;justify-content:space-between;gap:24px 48px;background:var(--a);border-radius:24px;padding:clamp(22px,2.6vw,36px) clamp(20px,3vw,40px)}.intro h3{font-size:clamp(25px,2.4vw,32px)}.intro p{margin-top:8px;max-width:620px;color:var(--mut,#4d555e)}.intro .seg{margin:0;flex:none;background:var(--b)}.intro+#app:not(:empty){margin-top:14px}@media(max-width:1000px){.intro{flex-direction:column;align-items:stretch}}
+.intro{display:flex;align-items:center;justify-content:space-between;gap:24px 48px;background:var(--a);border-radius:24px;padding:clamp(22px,2.6vw,36px) clamp(20px,3vw,40px)}.intro h3{font-size:clamp(25px,2.4vw,32px)}.intro p{margin-top:8px;max-width:620px;color:var(--mut,#4d555e)}.intro .seg{margin:0;flex:none;background:var(--b)}.intro+#app:not(:empty),.intro.low{margin-top:14px}.low .sv{font-weight:600;color:inherit}.low .sv:empty{display:none}.low .go{background:var(--ink);color:#fff}.low .go:hover{background:#33383f;color:#fff}.low p{max-width:680px;text-wrap:pretty}@media(max-width:900px){.left img{display:none}}@media(max-width:560px){.six .go{padding-inline:14px}}@media(max-width:1000px){.intro{flex-direction:column;align-items:stretch}}
 .k9 #o-dun{grid-column:1/-1;min-height:58px}@media(max-width:760px){:host(.on-tint){--a:#eff2f4;--b:#fff}}
 `;
 
@@ -89,7 +89,7 @@ const POS=['88%','62%','92%','12%'];
 const T={
 pl:{
  have:'Sprawdź, od czego zacząć',goal:'Zacznij od celu',hh:'Nie wiesz, co wybrać najpierw?',lh:'Zaznaczasz, jakie masz systemy, co chcesz poprawić i ile masz danych. Kreator podpowiada pierwsze pytanie i pokazuje, czego brakuje. Otworzy się na całym ekranie, a na stronę wrócisz jednym kliknięciem.',open:'Sprawdź, od czego zacząć',shut:'Wróć do listy celów',leadHome:'Pokaż, jakie masz systemy i dane. Na końcu zobaczysz pytanie na start, braki w danych i pierwszy krok.',
- h:'Nie wiesz, od którego zacząć?',lead:'Wybierz, co chcesz poprawić w programie, albo pokaż, jakie masz systemy i dane. Zobaczysz, od kogo zacząć i czego brakuje.',
+ h:'Nie wiesz, co wybrać?',lead:'Zaznacz, jakie masz systemy i dane. Zobaczysz, od czego zacząć i czego brakuje.',
  of:(a,b)=>`${a} z ${b}`,q1:'Z jakich systemów korzystasz?',q1h:'Model uczy się na danych, które już zbierasz, więc najpierw pytamy, gdzie one są. Tu niczego nie podłączasz.',q1p:'Zaznacz wszystko, co pasuje.',get:'Na końcu dostaniesz plan:',gl:['co może przewidzieć model','czy masz do tego dane','jaki jest pierwszy krok'],skip:'Możesz pominąć.',q2:'Co chcesz poprawić najpierw?',q2h:'Od celu zależy, co model ma przewidzieć. Wybierz jeden albo wpisz własny cel. Kolejne dodasz później.',q3:'Ile masz danych?',q3h:'Od tego zależy, czy model ma się na czym uczyć. Wystarczy szacunek.',nl:'Liczba klientów',hl:h=>`Ile historii: ${h}`,
  next:'Dalej',back:'Wstecz',show:'Pokaż mój plan',edit:'Zmień odpowiedzi',check:'Sprawdź, czy masz do tego dane',w:{ol:'Twój cel własnymi słowami',op:'Np. więcej rezerwacji zimą',oh:'To Twój cel. Na rozmowie zamienimy go na pytanie, na które model może odpowiedzieć.',oa:'Zamienimy Twój cel na pytanie, na które model może odpowiedzieć',og:['Ustalimy razem, co dokładnie ma przewidywać model.','Określimy, co Twój zespół zrobi z wynikiem.','Wybierzemy jedną liczbę i porównamy ją z grupą kontrolną.','Nie każdy cel wymaga modelu. Jeśli wystarczy prosta reguła, powiemy to.'],t:'Kreator',s:(a,b)=>`Krok ${a} z ${b}`,p:'Twój plan',f:'Wiadomość',close:'Wróć na stronę',cont:'Wróć do kreatora',sv:'Twoje odpowiedzi są zapisane.',fh:'Umów 60 minut rozmowy',fb:'Umów Bootcamp',fl:'Twój plan jest już w wiadomości. Podpisz się i wyślij ją ze swojej poczty.',m:'Wiadomość',n:'Imię i nazwisko',e:'Służbowy e-mail',c:'Firma',go:'Otwórz w poczcie',sh:'Jeszcze jeden krok: wyślij wiadomość ze swojej poczty',sp:'Jeśli poczta się nie otworzyła, skopiuj tekst poniżej i wyślij go na',again:'Otwórz jeszcze raz',long:'Wklej tu tekst wiadomości, jest już skopiowany.'},talk:'Omów ten plan z nami',which:'Dla którego systemu',stages:'Etap programu',
  N:['do 10 tys.','10-100 tys.','100 tys.-1 mln','ponad 1 mln','Nie wiem'],H:['Mniej niż 3 miesiące','3-12 miesięcy','Ponad rok','Nie wiem'],
@@ -129,7 +129,7 @@ pl:{
 },
 en:{
  have:'Find out where to start',goal:'Start from a goal',hh:'Not sure what to pick first?',lh:'Tick the systems you have, what you want to improve and how much data there is. The planner suggests a first question and shows what is missing. It opens on the full screen and one click takes you back to the page.',open:'Find out where to start',shut:'Back to the list of goals',leadHome:'Show us your systems and data. You finish with a first question, the gaps in your data and a first step.',
- h:'Not sure which one to start with?',lead:'Choose what you want to improve in your programme, or show us your systems and data. You will see who to start with and what is missing.',
+ h:'Not sure which one to pick?',lead:'Tick the systems and data you have. You will see where to start and what is missing.',
  of:(a,b)=>`${a} of ${b}`,q1:'Which systems do you use?',q1h:'The model learns from data you already collect, so we first ask where it is. You do not connect anything here.',q1p:'Pick everything that fits.',get:'At the end you get a plan:',gl:['what the model can predict','if you have the data for it','what the first step is'],skip:'You can skip this.',q2:'What do you want to improve first?',q2h:'Your goal decides what the model should predict. Pick one or write your own goal. You can add others later.',q3:'How much data do you have?',q3h:'This tells us if the model has enough to learn from. A rough guess is enough.',nl:'Number of customers',hl:h=>`How much history: ${h}`,
  next:'Next',back:'Back',show:'Show my plan',edit:'Change answers',check:'Check if you have the data',w:{ol:'Your goal in your own words',op:'E.g. more bookings in winter',oh:'This is your goal. On the call we turn it into a question a model can answer.',oa:'We turn your goal into a question a model can answer',og:['We agree together what exactly the model should predict.','We define what your team will do with the result.','We pick one number and compare it with a control group.','Not every goal needs a model. If a simple rule is enough, we will say so.'],t:'Planner',s:(a,b)=>`Step ${a} of ${b}`,p:'Your plan',f:'Message',close:'Back to the page',cont:'Back to the planner',sv:'Your answers are saved.',fh:'Book a 60-minute call',fb:'Book a Bootcamp',fl:'Your plan is already in the message. Add your name and send it from your email app.',m:'Message',n:'Full name',e:'Work email',c:'Company',go:'Open in email',sh:'One more step: send the message from your email app',sp:'If it did not open, copy the text below and send it to',again:'Open it again',long:'Paste the message here, it is already copied.'},talk:'Talk this plan through',which:'For which system',stages:'Programme stage',
  N:['up to 10,000','10,000-100,000','100,000-1 million','over 1 million','I do not know'],H:['Less than 3 months','3-12 months','Over a year','I do not know'],
@@ -171,7 +171,7 @@ en:{
 const still=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
 const rise=(e,y,ms,w=0)=>still()||e?.animate?.([{opacity:0,translate:`0 ${y}px`},{opacity:1,translate:'0 0'}],{duration:ms,delay:w,easing:'cubic-bezier(.2,.8,.2,1)',fill:'backwards'});
 const PIC=new Set([4,9,13,22,27,31,38,45,50,56,61,67,72,79,83,88]);
-const fresh=ctx=>({mode:ctx=='ly'?'':'goal',have:[],br:{},goal:null,pk:0,pre:false,to:'kontakt',ms:null,f:['','',''],sent:false,og:'',step:0,n:null,h:null,st:0,cur:''});
+const fresh=ctx=>({mode:'goal',have:[],br:{},goal:null,pk:0,pre:false,to:'kontakt',ms:null,f:['','',''],sent:false,og:'',step:0,n:null,h:null,st:0,cur:''});
 const KEEP={home:fresh('home'),ly:fresh('ly')},PK=['have','br','goal','pre','step','n','h','st','cur','og'];
 try{const o=JSON.parse(sessionStorage.ppk||'{}');for(const k in KEEP)for(const x of PK)if(o[k]&&x in o[k])KEEP[k][x]=o[k][x]}catch{}
 const save=()=>{try{sessionStorage.ppk=JSON.stringify(Object.fromEntries(Object.keys(KEEP).map(k=>[k,Object.fromEntries(PK.map(x=>[x,KEEP[k][x]]))])))}catch{}},MAIL='hello@persooa.com';
@@ -180,12 +180,11 @@ let W=null;
 function mount(section,ctx,full){
  const lang=document.documentElement.lang.startsWith('pl')?'pl':'en',t=T[lang],z=KEEP[ctx],ly=ctx=='ly';
  const G=[...t.G[ctx]],Q=[...F[ctx]],host=document.createElement('div'),top=section.querySelector('.top');
- host.id='kreator';host.className=full?'full':section.classList.contains('tint')?'on-tint':'';(ly&&section.querySelector('.lyt')||top).after(host);
+ host.id='kreator';host.className=full?'full':section.classList.contains('tint')?'on-tint':'';top.after(host);
  const root=host.attachShadow({mode:'open'}),$=i=>root.getElementById(i);
- const seg=`<div class="seg" role="group"><button id="m-goal" data-mode="goal">${t.goal}</button><button id="m-have" data-mode="have">${t.have}</button></div>`;
  const setOg=()=>{const o=z.og.trim();G[-1]=[o,o,...t.w.og]};Q[-1]=[0,0];setOg();
  const nb=s=>lang!='pl'?s.replace(/e-mail/g,'e\u2011mail'):s.replace(/e-mail/g,'e\u2011mail').replace(/(^|[\s(„>])([aiowzuAIOWZU]) /g,'$1$2\u00a0').replace(/(^|[\s(„>])([aiowzuAIOWZU]) /g,'$1$2\u00a0').replace(/(\d) (?=\d|tys|mln|miesi|minut|dni)/g,'$1\u00a0');
- root.innerHTML=`<style>${CSS}</style>${full?'':ly?`<div class="intro"><div><h3>${nb(t.h)}</h3><p>${nb(t.lead)}</p></div>${seg}</div>`:`<div class="intro" id="home"><div><h3>${nb(t.hh)}</h3><p>${nb(t.lh)}</p><p class="sv" id="sv"></p></div><button class="go" id="m-have" data-mode="have">${t.open}</button></div>`}<div id="app"></div>`;
+ root.innerHTML=`<style>${CSS}</style>${full?'':ly?'':`<div class="intro" id="home"><div><h3>${nb(t.hh)}</h3><p>${nb(t.lh)}</p><p class="sv" id="sv"></p></div><button class="go" id="m-have" data-mode="have">${t.open}</button></div>`}<div id="app"></div>${full||!ly?'':`<div class="intro low"><div><h3>${nb(t.h)}</h3><p>${nb(t.lead)}</p><p class="sv" id="sv"></p></div><button class="go" id="m-have" data-mode="have">${t.open}</button></div>`}`;
  const ico=n=>LOGO[n]?`<svg viewBox="0 0 24 24" aria-hidden="true">${LOGO[n]}</svg>`:'';
  const has=k=>z.have.includes(k),steps=()=>z.pre?['have','size']:['have','goal','size'],own=k=>k=='tx'&&ly?t.shop[0]:t.S[k][0];
  const tech=k=>(z.br[k]||[]).filter(i=>i<B[k].length).map(i=>B[k][i][0]);
@@ -255,7 +254,7 @@ function mount(section,ctx,full){
 
  let key='';
  function draw(focus){const a=root.activeElement?.id,goal=md()=='goal',N=steps().length;
-  if(!full){section.dataset.kx=host.dataset.k=z.mode;const g=$('m-goal'),o=z.have.length>0;if(g)g.setAttribute('aria-pressed',goal);else{$('m-have').textContent=o?t.w.cont:t.open;$('sv').textContent=o?nb(t.w.sv):''}
+  if(!full){section.dataset.kx=host.dataset.k=z.mode;const o=z.have.length>0;{$('m-have').textContent=o?t.w.cont:t.open;$('sv').textContent=o?nb(t.w.sv):''}
    if(!goal||!ly){$('app').innerHTML='';return}}
   ro.disconnect();const done=full&&z.step==N,fin=full&&z.step>N;$('app').innerHTML=!full?goals():fin?form():done?result():`<div class="wrap">${step()}</div>`;
   if($('map')){ro.observe($('map'));wire();alive()}
@@ -266,8 +265,7 @@ function mount(section,ctx,full){
  root.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;let f;
   if(d.mode=='have'){openK(ctx);return}
   if('close'in d){W.leave();return}
-  if(d.mode){z.mode=ly&&z.mode==d.mode?'':d.mode;z.st=Q[z.pk]?Q[z.pk][0]:0;f='m-'+d.mode}
-  else if(d.have){const k=d.have;z.cur=k;if(has(k)){z.have=z.have.filter(x=>x!=k);delete z.br[k]}else{z.have=k=='dun'?['dun']:[...z.have.filter(x=>x!='dun'&&!(k=='none'&&x=='prog')&&!(k=='prog'&&x=='none')),k];if(k=='none')delete z.br.prog;if(k=='dun')z.br={};if(z.goal!=null&&!allow(z.goal)){z.goal=null;z.st=0}}}
+  if(d.have){const k=d.have;z.cur=k;if(has(k)){z.have=z.have.filter(x=>x!=k);delete z.br[k]}else{z.have=k=='dun'?['dun']:[...z.have.filter(x=>x!='dun'&&!(k=='none'&&x=='prog')&&!(k=='prog'&&x=='none')),k];if(k=='none')delete z.br.prog;if(k=='dun')z.br={};if(z.goal!=null&&!allow(z.goal)){z.goal=null;z.st=0}}}
   else if(d.br){const[k,v]=d.br.split('|'),a=z.br[k]||[];z.br[k]=a.includes(+v)?a.filter(x=>x!=v):[...a,+v];z.cur=k}
   else if(d.cur)z.cur=d.cur;
   else if(d.st){z.st=+d.st;const l=list();if(!full)z.pk=l[0];else if(z.goal!==-1&&!l.includes(z.goal))z.goal=z.og.trim()?-1:null}
