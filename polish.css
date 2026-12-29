@@ -1,0 +1,30 @@
+/* Small finishing details for the whole site and AI Prediction Designer. Loaded after site.css. */
+:root{--soft-out:cubic-bezier(.2,.8,.2,1)}
+::selection{background:#ff4b1f3d}
+a,button{-webkit-tap-highlight-color:transparent}
+
+/* Figures keep their width while they change */
+[data-lyr],output,.lyt dd,.brk,.igs em,.wdb,.pv45,.m45 table,.m45 dd{font-variant-numeric:tabular-nums}
+
+/* Designer: tiles answer to the pointer, finished steps stay visible */
+.b45 button,.q45 button{transition:background .25s,color .25s,border-color .25s,box-shadow .35s var(--soft-out),transform .35s var(--soft-out)}
+.n45 button{transition:background .3s,color .3s}
+.n45 i{transition:background .3s,color .3s}
+.n45 li:has(~ li [aria-current]) i{background:#15171a;color:#fff}
+.lyt [role=tab]{transition:background .25s,color .25s,box-shadow .35s var(--soft-out)}
+@media (hover:hover){
+.b45 button:hover,.q45 button:hover{border-color:#15171a33;box-shadow:0 1px 2px #15171a0a,0 14px 34px #15171a17;transform:translateY(-2px)}
+.b45 [aria-pressed=true]:hover,.q45 [aria-pressed=true]:hover{border-color:transparent}
+.n45 button:not(:disabled):not([aria-current]):hover{background:#e6eaed}
+.lyt [role=tab]:not([aria-selected=true]):hover{box-shadow:0 1px 2px #15171a0a,0 10px 26px #15171a14}
+}
+.b45 button:active,.q45 button:active{transform:scale(.985);transition-duration:.08s}
+
+/* Designer: the last sector no longer sits alone in its row */
+@media (min-width:1200px){
+.b45{grid-template-columns:repeat(4,minmax(0,1fr))}
+.b45 button:last-child:nth-child(4n+1):not(:only-child){grid-column:1/-1;flex-direction:row;align-items:center;min-height:64px}
+.b45 button:last-child:nth-child(4n+1):not(:only-child) b{margin:0}
+}
+@media (max-width:620px){.b45 button:last-child:nth-child(odd):not(:only-child){grid-column:1/-1;flex-direction:row;align-items:center;min-height:64px}.b45 button:last-child:nth-child(odd):not(:only-child) b{margin:0}}
+@media (prefers-reduced-motion:reduce){.b45 button,.q45 button,.n45 button,.n45 i,.lyt [role=tab]{transition:none}.b45 button:hover,.q45 button:hover,.b45 button:active,.q45 button:active{transform:none}}
