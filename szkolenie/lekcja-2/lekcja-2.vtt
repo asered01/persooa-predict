@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00.900 --> 00:06.600
+Zespół albo dostawca pokazuje Ci model, który wskaże klientów na kolejną kampanię.
+
+00:07.120 --> 00:10.540
+Jeśli oprzesz na nim budżet, to Ty odpowiadasz za wynik.
+
+00:11.300 --> 00:13.060
+Nie musisz znać się na algorytmach.
+
+00:13.240 --> 00:15.160
+Musisz wiedzieć, o co zapytać.
+
+00:16.720 --> 00:17.920
+Zacznij od danych.
+
+00:18.380 --> 00:20.580
+Model uczy się z historii zachowań:
+
+00:20.780 --> 00:23.280
+co klienci robili i co zrobili potem.
+
+00:24.100 --> 00:27.860
+Potrzebuje stałego numeru klienta, zdarzenia i daty.
+
+00:28.720 --> 00:31.420
+W sieci omnichannel te zdarzenia leżą osobno:
+
+00:31.420 --> 00:35.660
+paragony w systemie kasowym, wizyty w sklepie internetowym,
+
+00:35.840 --> 00:38.880
+kupony w aplikacji, rozmowy na infolinii.
+
+00:39.280 --> 00:44.040
+Jeśli nie są połączone jednym numerem, model widzi jedną osobę jako dwie.
+
+00:44.880 --> 00:49.280
+W sklepie to stały klient, a online ktoś, kto nigdy nie wrócił.
+
+00:49.460 --> 00:52.580
+Potem zapytaj, jak się uczył.
+
+00:52.800 --> 00:56.740
+Dostaje na przykład dane od stycznia do listopada i ma wskazać,
+
+00:56.740 --> 00:58.080
+kto kupi w grudniu.
+
+00:58.240 --> 01:02.120
+Grudzień już minął, więc od razu widać, gdzie się pomylił.
+
+01:02.120 --> 01:06.880
+Tak wychwytuje zależności, których nikt nie wpisał mu jako reguły.
+
+01:07.700 --> 01:10.960
+Sama dłuższa przerwa w zakupach może nic nie znaczyć.
+
+01:11.600 --> 01:16.060
+Ta sama przerwa po zwrocie w sklepie, u kogoś, kto przestał otwierać aplikację,
+
+01:16.340 --> 01:17.180
+znaczy już dużo.
+
+01:18.620 --> 01:22.420
+Najważniejsze jest porównanie z tym, co robicie dziś, na okresie,
+
+01:22.420 --> 01:23.900
+którego model nie widział.
+
+01:24.800 --> 01:28.640
+Załóżmy, że obecna lista trafia w trzydziestu jeden przypadkach na sto,
+
+01:29.160 --> 01:31.160
+a model w czterdziestu sześciu.
+
+01:31.160 --> 01:36.380
+Przy stu tysiącach kontaktów to piętnaście tysięcy trafnych więcej,
+
+01:36.560 --> 01:39.420
+z tym samym zespołem i tym samym budżetem.
+
+01:40.400 --> 01:43.020
+Od tej różnicy liczysz, czy model się opłaca.
+
+01:44.680 --> 01:47.440
+Są też sytuacje, w których lepiej mu nie ufać.
+
+01:48.240 --> 01:52.640
+Kiedy klient płaci w sklepie bez karty klubowej, bo jego historii po prostu nie
+
+01:52.640 --> 01:53.440
+ma.
+
+01:53.840 --> 01:57.900
+Kiedy sieć właśnie zmieniła ceny albo zamknęła część sklepów,
+
+01:57.900 --> 02:01.180
+bo dawne zachowania gorzej opisują to, co będzie.
+
+02:02.200 --> 02:03.760
+I kiedy pytasz o powód.
+
+02:03.760 --> 02:09.160
+Model pokaże, że klient przestaje kupować, ale nie powie, że się przeprowadził.
+
+02:10.820 --> 02:14.060
+Na najbliższe spotkanie zabierz więc trzy pytania.
+
+02:14.900 --> 02:18.400
+Czy model widzi sklepy i online jako jednego klienta?
+
+02:19.500 --> 02:21.420
+Na jakim okresie był sprawdzony?
+
+02:22.600 --> 02:25.920
+I o ile jest lepszy od tego, co robimy dziś?
+
+02:27.320 --> 02:32.040
+W kolejnej lekcji: przy których decyzjach taka wiedza daje najwięcej.
