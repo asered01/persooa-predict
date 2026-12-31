@@ -1,106 +1,244 @@
 WEBVTT
 
-00:00.900 --> 00:05.820
-Operator telefoniczny postanowił zadbać o klientów i doradził im zmianę taryfy na
+00:00.900 --> 00:03.450
+Kampania przyniosła tysiąc zakupów.
 
-00:05.820 --> 00:06.620
-lepszą.
+00:03.800 --> 00:04.630
+Dobry wynik?
 
-00:07.030 --> 00:08.530
-Odeszło dziesięć procent.
+00:05.260 --> 00:06.060
+Nie wiadomo.
 
-00:08.530 --> 00:11.250
-W grupie, którą zostawiono w spokoju, sześć.
+00:06.380 --> 00:10.070
+Brakuje jednej liczby: ile zakupów byłoby bez niej.
 
-00:12.770 --> 00:16.920
-Rada, która miała zatrzymać klientów, część z nich skłoniła do odejścia.
+00:11.070 --> 00:12.840
+Część klientów kupiłaby i tak.
 
-00:18.520 --> 00:21.930
-Inny operator zadzwonił tylko do osób wskazanych przez model.
+00:13.270 --> 00:16.720
+Mieli to w planach, przyszła wypłata albo zbliżał się urlop.
 
-00:22.790 --> 00:26.440
-Bez telefonu odeszło siedemnaście i dwie dziesiąte procent z nich.
+00:17.130 --> 00:20.580
+Raport dopisze te zakupy do kampanii, bo przyszły po niej.
 
-00:27.180 --> 00:29.860
-Po telefonie piętnaście i trzy dziesiąte.
+00:20.890 --> 00:24.740
+Żeby poznać prawdę, część klientów nie może dostać kampanii.
 
-00:29.860 --> 00:32.500
-Tym razem kontakt pomógł.
+00:25.050 --> 00:26.880
+Wtedy widzisz, co zrobią sami.
 
-00:33.560 --> 00:37.050
-Dwie firmy, ten sam pomysł, przeciwny skutek.
+00:27.980 --> 00:30.680
+Losujesz dwie grupy, po dziesięć tysięcy osób.
 
-00:37.750 --> 00:40.380
-Sama wiedza, kto odejdzie, więc nie wystarcza.
+00:30.680 --> 00:35.010
+Losujesz, a nie wybierasz, bo tylko wtedy grupy są podobne.
 
-00:41.140 --> 00:44.310
-Liczy się jeszcze, na kogo zadziała to, co chcesz zrobić.
+00:35.440 --> 00:37.830
+Pierwsza dostaje ofertę, druga nic.
 
-00:45.910 --> 00:48.180
-Dlatego dobra lista ma trzy grupy.
+00:38.380 --> 00:42.750
+Po czterech tygodniach liczysz zakupy w obu, w sklepach i w internecie razem.
 
-00:48.960 --> 00:52.440
-Pierwsza: ci, którzy kupią albo zostaną i tak.
+00:43.950 --> 00:45.940
+W pierwszej kupiło tysiąc osób.
 
-00:53.180 --> 00:55.370
-Im pokazujesz nowości, bez rabatu.
+00:46.450 --> 00:50.210
+W drugiej, bez żadnej oferty, osiemset sześćdziesiąt.
 
-00:56.190 --> 00:59.100
-Druga: ci, których decyzję możesz zmienić.
+00:50.210 --> 00:53.320
+Kampania dołożyła więc sto czterdzieści zakupów.
 
-00:59.800 --> 01:01.190
-Na nich wydajesz budżet.
+00:53.670 --> 00:56.440
+Pozostałe osiemset sześćdziesiąt i tak by było.
 
-01:01.930 --> 01:05.270
-Trzecia: ci, których lepiej teraz nie ruszać.
+00:57.540 --> 01:00.260
+Taki test łatwo zepsuć na cztery sposoby.
 
-01:06.810 --> 01:09.590
-I ta lista nie może leżeć w pliku u analityka.
+01:00.260 --> 01:04.210
+Pierwszy: ktoś wybiera grupę zamiast ją wylosować.
 
-01:09.590 --> 01:12.490
-Ma być tam, gdzie zapada decyzja.
+01:04.680 --> 01:08.930
+Jeśli ofertę dostają najlepsi klienci, wynik zawsze będzie ładny.
 
-01:13.170 --> 01:16.020
-W aplikacji klient widzi nowość zamiast kodu.
+01:10.070 --> 01:11.840
+Drugi: za mała grupa.
 
-01:16.760 --> 01:20.210
-Na paragonie jest oferta na kategorię, z której zrezygnował.
+01:12.190 --> 01:16.120
+Przy stu osobach dwa zakupy więcej to przypadek, a nie sukces.
 
-01:20.830 --> 01:23.100
-Doradca w salonie wie, co pokazać.
+01:16.590 --> 01:19.860
+Zanim zaczniesz, policz, ilu klientów potrzebujesz.
 
-01:23.700 --> 01:28.550
-Konsultant na infolinii widzi, że ten klient waży dziś decyzję o odejściu.
+01:20.350 --> 01:22.260
+Trzeci: za krótki czas.
 
-01:29.950 --> 01:32.380
-Coraz częściej tę pracę zaczyna agent AI.
+01:22.750 --> 01:26.480
+Klient mógł kupić dziś to, co i tak kupiłby za dwa tygodnie.
 
-01:33.360 --> 01:37.390
-Rano sprawdza predykcje, przygotowuje listę i propozycję wiadomości.
+01:27.270 --> 01:29.180
+Popatrz więc także na kolejny miesiąc.
 
-01:38.150 --> 01:39.170
-Człowiek zatwierdza.
+01:30.220 --> 01:32.380
+Czwarty: liczysz jeden kanał.
 
-01:39.170 --> 01:44.350
-Bez predykcji taki agent zgaduje, tylko szybciej i na większą skalę.
+01:32.380 --> 01:35.630
+Ktoś dostał kod w aplikacji, a kupił w sklepie.
 
-01:44.970 --> 01:47.520
-Z predykcją wie, od kogo zacząć.
+01:36.040 --> 01:39.550
+Jeśli widzisz tylko aplikację, połowa wyniku znika.
 
-01:48.920 --> 01:53.880
-Firmy, które to ułożą, podejmują codziennie tysiące takich małych decyzji lepiej
+01:40.730 --> 01:41.860
+Teraz pieniądze.
 
-01:53.880 --> 01:54.730
-niż rok temu.
+01:42.350 --> 01:44.870
+Na każdym dodatkowym zakupie zarabiasz trzydzieści euro.
 
-01:55.470 --> 01:57.960
-Reszta dalej wysyła jeden mail do wszystkich.
+01:44.870 --> 01:49.930
+Sto czterdzieści razy trzydzieści to cztery tysiące dwieście.
 
-01:59.020 --> 02:04.490
-Zapytaj u siebie: co konkretnie zrobimy jutro inaczej, jeśli dostaniemy tę listę
+01:49.930 --> 01:53.960
+Ale rabat, pięć euro, dostał cały tysiąc kupujących.
 
-02:04.490 --> 02:05.290
-dziś?
+01:54.350 --> 01:55.540
+To pięć tysięcy.
 
-02:06.200 --> 02:11.000
-W następnej lekcji: jak udowodnić finansom, że to się opłaciło.
+01:56.010 --> 02:00.370
+Kampania, która w raporcie wyglądała na sukces, straciła osiemset euro.
+
+02:00.370 --> 02:05.130
+A gdyby rabat dostało tylko trzysta osób, które się wahały?
+
+02:05.740 --> 02:10.720
+Jeśli dodatkowych zakupów byłoby tyle samo, koszt spada do półtora tysiąca i zostaje
+
+02:10.720 --> 02:13.210
+dwa tysiące siedemset na plusie.
+
+02:13.540 --> 02:15.650
+Ta sama oferta, inna lista.
+
+02:16.100 --> 02:18.810
+Czy tak będzie u Ciebie, pokaże tylko test.
+
+02:19.950 --> 02:22.200
+Model sprawdzasz tą samą metodą.
+
+02:22.810 --> 02:27.390
+Jedna wylosowana część klientów działa po staremu, według Twoich dotychczasowych
+
+02:27.390 --> 02:28.190
+zasad.
+
+02:28.390 --> 02:30.360
+Druga według predykcji.
+
+02:30.850 --> 02:32.530
+Oferta i budżet są te same.
+
+02:32.530 --> 02:35.240
+Po kilku tygodniach porównujesz wynik.
+
+02:36.220 --> 02:40.110
+Jeśli predykcja nie wygrywa z tym, co robisz dziś, nie płać za nią.
+
+02:40.500 --> 02:44.330
+Jeśli wygrywa, masz własny dowód, a nie prezentację dostawcy.
+
+02:44.940 --> 02:50.910
+Zasady ustal przed startem: co mierzysz, jak długo i jaki wynik uznasz za dobry.
+
+02:51.300 --> 02:53.090
+Potem trudno je naciągnąć.
+
+02:54.210 --> 02:55.840
+Od której decyzji zacząć?
+
+02:56.490 --> 02:58.840
+Od tej, przy której cztery razy odpowiesz:
+
+02:59.250 --> 02:59.930
+tak.
+
+02:59.930 --> 03:01.120
+Podejmujemy ją często?
+
+03:01.950 --> 03:02.900
+Kosztuje nas dużo?
+
+03:03.730 --> 03:05.750
+Mamy dane o klientach, których dotyczy?
+
+03:05.750 --> 03:08.020
+Wynik zobaczymy w kilka tygodni?
+
+03:08.770 --> 03:12.060
+Rabaty i odejścia zwykle spełniają wszystkie cztery.
+
+03:13.200 --> 03:15.330
+Potem usiądź nad nią z zespołem.
+
+03:15.760 --> 03:17.770
+Marketing wie, co można wysłać.
+
+03:18.100 --> 03:20.530
+Zespół danych wie, co jest w systemach.
+
+03:21.520 --> 03:23.190
+Finanse wiedzą, jak liczyć zysk.
+
+03:23.640 --> 03:28.990
+W pięć dni da się przejść od problemu do projektu, rachunku i wyceny pilotażu.
+
+03:29.320 --> 03:30.750
+Czasem wychodzi, że nie warto.
+
+03:31.420 --> 03:33.550
+Lepiej wiedzieć to po tygodniu niż po roku.
+
+03:34.100 --> 03:39.190
+Potem jest pilotaż, czyli jedna decyzja i jeden test na prawdziwych klientach.
+
+03:39.500 --> 03:41.790
+Dopiero po nim decydujesz, czy iść dalej.
+
+03:43.030 --> 03:44.940
+I ostatnia rzecz: czas.
+
+03:45.630 --> 03:47.200
+Model możesz kupić za rok.
+
+03:47.710 --> 03:50.040
+Wyników własnych testów nie kupisz.
+
+03:50.450 --> 03:54.700
+Komu rabat pomógł, komu zaszkodził, kto wrócił po jednej wiadomości.
+
+03:55.230 --> 03:59.500
+Tego uczysz się tylko na swoich klientach, kampania po kampanii.
+
+04:00.520 --> 04:05.570
+Firma, która zrobi jeden taki test w miesiącu, za rok będzie miała dwanaście odpowiedzi.
+
+04:06.020 --> 04:09.250
+Ta, która poczeka, będzie dopiero zadawać pierwsze pytanie.
+
+04:10.510 --> 04:11.480
+Zbierzmy to razem.
+
+04:12.130 --> 04:13.820
+Zapytaj, co klient zrobi.
+
+04:14.390 --> 04:15.800
+Sprawdź, czy masz dane.
+
+04:16.450 --> 04:18.380
+Zdecyduj, co zrobisz inaczej.
+
+04:18.810 --> 04:21.880
+I porównaj wynik z grupą, w której nic się nie zmieniło.
+
+04:22.290 --> 04:26.900
+Przy najbliższej kampanii zostaw więc wylosowaną część klientów bez oferty.
+
+04:27.290 --> 04:30.420
+Od tego możesz zacząć już teraz, nawet bez modelu.
